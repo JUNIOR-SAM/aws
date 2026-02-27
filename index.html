@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AWS Cloud Deployment Case Study</title>
+    <link rel="stylesheet" href="bootstrap.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-light">
+
+
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary mb-4 rounded-3 mt-3 justify-content-center container">
+        <a class="navbar-brand mx-auto text-center" href="#">AWS Cloud Deployment Project</a>
+    </nav>
+
+
+    <div class="container">
+        <header
+            class="mb-4  text-white rounded-3 py-4 text-center d-flex flex-column align-items-center justify-content-center">
+            <h1 class="display-5 mb-2">AWS Cloud Deployment Project</h1>
+            <p class="lead mb-0">Deploying an Oraimo Website Clone on Windows EC2 using IIS</p>
+        </header>
+
+
+        <section class="mb-4">
+            <h2>Project Overview</h2>
+            <p>
+                This project demonstrates how I deployed a static website to the cloud using Amazon Web Services (AWS).
+                The deployment was done on a Microsoft Windows EC2 instance configured with IIS.
+            </p>
+        </section>
+
+
+        <section class="mb-4">
+            <h2>Technologies Used</h2>
+            <ul class="list-group list-group-flush">
+                <li class="list-group-item">Amazon Web Services (AWS)</li>
+                <li class="list-group-item">EC2 (Windows Server)</li>
+                <li class="list-group-item">IAM (Identity and Access Management)</li>
+                <li class="list-group-item">VPC, Subnet, Internet Gateway</li>
+                <li class="list-group-item">Security Groups</li>
+                <li class="list-group-item">Remote Desktop Protocol (RDP)</li>
+                <li class="list-group-item">IIS (Internet Information Services)</li>
+                <li class="list-group-item">HTML, CSS, JavaScript</li>
+            </ul>
+        </section>
+
+
+        <section class="mb-4">
+            <h2>Architecture Process</h2>
+            <ol class="list-group list-group-numbered" style="margin: 0 -10px;">
+                <li class="list-group-item">Created AWS root account and configured billing alarm</li>
+                <li class="list-group-item">Created IAM user for secure access</li>
+                <li class="list-group-item">Configured VPC, Subnet, Internet Gateway</li>
+                <li class="list-group-item">Set up Security Group rules</li>
+                <li class="list-group-item">Launched Windows EC2 instance</li>
+                <li class="list-group-item">Connected via Remote Desktop</li>
+                <li class="list-group-item">Installed and enabled IIS</li>
+                <li class="list-group-item">Deployed website files to C:\inetpub\wwwroot</li>
+            </ol>
+        </section>
+
+
+        <section class="mb-4">
+            <h2 class="text-center pb-2">Project Screenshots</h2>
+            <div class="row">
+                <div class="col-md-3 mb-3">
+                    <div class="card">
+                        <img src="media/one.png" class="card-img-top" alt="AWS Console Screenshot">
+                        <div class="card-body">
+                            <p class="card-text">AWS Console: Sign in Page</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3 mb-3">
+                    <div class="card">
+                        <img src="media/two.png" class="card-img-top" alt="EC2 Instance Screenshot">
+                        <div class="card-body">
+                            <p class="card-text">AWS Console: Dashboard Page</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3 mb-3">
+                    <div class="card">
+                        <img src="media/four.png" class="card-img-top" alt="EC2 Instance Screenshot">
+                        <div class="card-body">
+                            <p class="card-text">EC2 Instance: Setting up Instance</p>
+                        </div>
+                    </div>
+                </div>
+                    <div class="col-md-3 mb-3">
+                    <div class="card">
+                        <img src="media/three.png" class="card-img-top" alt="AWS Console Screenshot">
+                        <div class="card-body">
+                            <p class="card-text">EC2 : Launching linux Instance </p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Add more images as needed -->
+            </div>
+
+
+
+                <div class="row">
+                <div class="col-md-3 mb-3">
+                    <div class="card">
+                        <img src="media/seven.png" class="card-img-top" alt="AWS Console Screenshot">
+                        <div class="card-body">
+                            <p class="card-text">Login page of an IAM User</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3 mb-3">
+                    <div class="card">
+                        <img src="media/five.png" class="card-img-top" alt="EC2 Instance Screenshot">
+                        <div class="card-body">
+                            <p class="card-text">EC2 : Launching window Instance</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3 mb-3">
+                    <div class="card">
+                        <img src="media/six.png" class="card-img-top" alt="EC2 Instance Screenshot">
+                        <div class="card-body">
+                            <p class="card-text">EC2 Instance: Setting up Instance</p>
+                        </div>
+                    </div>
+                </div>
+                    <div class="col-md-3 mb-3">
+                    <div class="card">
+                        <img src="media/eight.png" class="card-img-top" alt="AWS Console Screenshot">
+                        <div class="card-body">
+                            <p class="card-text">Interface to MFA for IAM User</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Add more images as needed -->
+            </div>
+        </section>
+
+
+        <section class="mb-4">
+            <h2 class="text-center pb-2">Demo Videos</h2>
+            <div class="row">
+                <div class="col-md-4 mb-3 border border-1 border-black rounded-2">
+                    <div class="ratio ratio-16x9">
+                        <video controls>
+                            <source src="media/acct-alias.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+                    <div class="text-center mt-2">Setting the account alias</div>
+                </div>
+                <div class="col-md-4 mb-3 border border-1 border-black rounded-2">
+                    <div class="ratio ratio-16x9">
+                        <video controls>
+                            <source src="media/billing-alarm.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+                    <div class="text-center mt-2">Setting billing</div>
+                </div>
+                <div class="col-md-4 mb-3 border border-1 border-black rounded-2">
+                    <div class="ratio ratio-16x9">
+                        <video controls>
+                            <source src="media/user-group.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+                    <div class="text-center mt-2">Creating User Group</div>
+                </div>
+                <!-- Add more videos as needed -->
+            </div>
+
+            <!-- <div class="row ">
+                <div class="col-md-4 mb-3 border border-1 border-black rounded-2">
+                    <div class="ratio ratio-16x9">
+                        <video controls>
+                            <source src="media/vpc.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+                    <div class="text-center mt-2">Creating Vpc For IAM User</div>
+                </div>
+                <div class="col-md-4 mb-3 border border-1 border-black rounded-2">
+                    <div class="ratio ratio-16x9">
+                        <video controls>
+                            <source src="media/sg.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+                    <div class="text-center mt-2">Setting up security aspect</div>
+                </div>
+                <div class="col-md-4 mb-3 border border-1 border-black rounded-2">
+                    <div class="ratio ratio-16x9">
+                        <video controls>
+                            <source src="media/route-table.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+                    <div class="text-center mt-2">How to set up route table</div>
+                </div>
+                <!-- Add more videos as needed -->
+            <!-- </div> -->
+        </section>
+        <section class="mb-4">
+            <h2>Project Highlights & Security Features</h2>
+            <ul class="list-group list-group-flush">
+                <li class="list-group-item">IAM best practices for secure access</li>
+                <li class="list-group-item">Network segmentation with VPC and subnets</li>
+                <li class="list-group-item">Security Groups for traffic control</li>
+                <li class="list-group-item">Least privilege principle in permissions</li>
+                <li class="list-group-item">Monitoring and logging enabled</li>
+            </ul>
+        </section>
+
+
+        <section class="mb-4">
+            <h2>What I Learned</h2>
+            <p>
+                This project strengthened my understanding of cloud infrastructure, server configuration, secure IAM
+                practices, and real-world website deployment.
+            </p>
+        </section>
+
+
+        <footer class="text-center py-2 bg-primary text-white rounded mb-4 mb-lg-2">
+            <p class="mb-0">Created by Samuel Oyebode | Cloud Computing Student</p>
+        </footer>
+
+    </div>
+
+</body>
+
+</html>
